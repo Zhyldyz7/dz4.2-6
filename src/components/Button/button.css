@@ -1,0 +1,62 @@
+.uk-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--uk-space-2);
+  border: 1px solid transparent;
+  border-radius: var(--uk-radius-md);
+  font-family: var(--uk-font-family);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--uk-transition), border-color var(--uk-transition), color var(--uk-transition), box-shadow var(--uk-transition);
+}
+
+.uk-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--uk-color-focus);
+}
+
+.uk-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.uk-button--loading:disabled {
+  cursor: progress;
+  opacity: 0.8;
+}
+
+.uk-button--sm { height: 32px; padding: 0 var(--uk-space-3); font-size: var(--uk-font-size-sm); }
+.uk-button--md { height: 40px; padding: 0 var(--uk-space-4); font-size: var(--uk-font-size-md); }
+.uk-button--lg { height: 48px; padding: 0 var(--uk-space-6); font-size: var(--uk-font-size-lg); }
+.uk-button--full { width: 100%; }
+
+.uk-button--primary { background: var(--uk-color-primary); color: #fff; }
+.uk-button--primary:hover:not(:disabled) { background: var(--uk-color-primary-hover); }
+
+.uk-button--secondary { background: var(--uk-color-primary-soft); color: var(--uk-color-primary); }
+.uk-button--secondary:hover:not(:disabled) { background: #e0e7ff; }
+
+.uk-button--outline { background: var(--uk-color-bg); color: var(--uk-color-text); border-color: var(--uk-color-border); }
+.uk-button--outline:hover:not(:disabled) { background: var(--uk-color-bg-muted); }
+
+.uk-button--ghost { background: transparent; color: var(--uk-color-text); }
+.uk-button--ghost:hover:not(:disabled) { background: var(--uk-color-bg-muted); }
+
+.uk-button--danger { background: var(--uk-color-danger); color: #fff; }
+.uk-button--danger:hover:not(:disabled) { background: var(--uk-color-danger-hover); }
+
+.uk-spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--uk-radius-full);
+  animation: uk-spin 0.7s linear infinite;
+}
+
+@keyframes uk-spin {
+  to { transform: rotate(360deg); }
+}

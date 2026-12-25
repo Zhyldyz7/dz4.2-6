@@ -1,0 +1,7 @@
+@import './tokens.css';
+@import '../components/Button/button.css';
+@import '../components/Input/input.css';
+@import '../components/Modal/modal.css';
+@import '../components/Badge/badge.css';
+@import '../components/Card/card.css';
+@import '../components/Switch/switch.css';

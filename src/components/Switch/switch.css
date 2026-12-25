@@ -1,0 +1,52 @@
+.uk-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--uk-space-2);
+  font-family: var(--uk-font-family);
+  font-size: var(--uk-font-size-md);
+  color: var(--uk-color-text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.uk-switch--disabled { cursor: not-allowed; opacity: 0.55; }
+
+.uk-switch__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.uk-switch__track {
+  position: relative;
+  flex-shrink: 0;
+  width: 40px;
+  height: 22px;
+  border-radius: var(--uk-radius-full);
+  background: var(--uk-color-border);
+  transition: background-color var(--uk-transition), box-shadow var(--uk-transition);
+}
+
+.uk-switch__thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--uk-radius-full);
+  background: #fff;
+  box-shadow: var(--uk-shadow-sm);
+  transition: transform var(--uk-transition);
+}
+
+.uk-switch--sm .uk-switch__track { width: 32px; height: 18px; }
+.uk-switch--sm .uk-switch__thumb { width: 14px; height: 14px; }
+
+.uk-switch__input:checked + .uk-switch__track { background: var(--uk-color-primary); }
+.uk-switch__input:checked + .uk-switch__track .uk-switch__thumb { transform: translateX(18px); }
+.uk-switch--sm .uk-switch__input:checked + .uk-switch__track .uk-switch__thumb { transform: translateX(14px); }
+.uk-switch__input:focus-visible + .uk-switch__track { box-shadow: 0 0 0 3px var(--uk-color-focus); }

@@ -1,0 +1,26 @@
+.uk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--uk-radius-full);
+  font-family: var(--uk-font-family);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.uk-badge--sm { padding: 3px var(--uk-space-2); font-size: 12px; }
+.uk-badge--md { padding: 5px 10px; font-size: var(--uk-font-size-sm); }
+
+.uk-badge--neutral { background: var(--uk-color-bg-muted); color: var(--uk-color-text); }
+.uk-badge--primary { background: var(--uk-color-primary-soft); color: var(--uk-color-primary); }
+.uk-badge--success { background: var(--uk-color-success-soft); color: var(--uk-color-success); }
+.uk-badge--warning { background: var(--uk-color-warning-soft); color: var(--uk-color-warning); }
+.uk-badge--danger { background: var(--uk-color-danger-soft); color: var(--uk-color-danger); }
+
+.uk-badge__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--uk-radius-full);
+  background: currentColor;
+}
